@@ -41,6 +41,20 @@
         },
         {
           "@type": "SoftwareApplication",
+          "name": "Paywall Search Dimmer Pro",
+          "applicationCategory": "BrowserApplication",
+          "operatingSystem": "Chrome, Firefox, Edge, Brave",
+          "description": "A browser extension that dims or hides paywalled websites directly on Google, Bing, and DuckDuckGo search results with one-click blocking, presets, and free-source search.",
+          "offers": {
+            "@type": "Offer",
+            "price": "4.99",
+            "priceCurrency": "USD",
+            "url": "https://gumroad.com"
+          }
+        },
+
+        {
+          "@type": "SoftwareApplication",
           "name": "APIScompress",
           "applicationCategory": "DeveloperApplication",
           "operatingSystem": "Cloud",
@@ -352,6 +366,11 @@
                     <img src="APIsLabsAPIsOut.png" alt="APISout JSON Transformer Tool" class="nav-thumb">
                     <span>APISout API</span>
                 </a>
+                <a href="#psd-pro" class="nav-item" onclick="switchTab(event, 'pane-psd-pro', 'psd-pro')">
+                    <img src="paywallsearchdimmerpro.png" alt="Paywall Search Dimmer Pro Extension" class="nav-thumb">
+                    <span>Paywall Search Dimmer Pro</span>
+                </a>
+
             </nav>
 
             <!-- Detail Display Pane -->
@@ -394,7 +413,44 @@
                     </div>
                 </section>
 
-                <!-- APISout Pane -->
+                <!-- Paywall Search Dimmer Pro Pane -->
+                <section id="pane-psd-pro" class="portal-card">
+                    <div class="product-header">
+                        <div class="product-title-area">
+                            <img src="paywallsearchdimmerpro.png" alt="Paywall Search Dimmer Pro Logo" class="product-logo">
+                            <div class="product-title-group">
+                                <h2>Paywall Search Dimmer Pro (v1.0.0)</h2>
+                                <span class="tagline">Search Engine Paywall Filter &amp; Discovery Extension</span>
+                            </div>
+                        </div>
+                        <div class="status-badge"><span class="status-dot"></span> Chrome &amp; Firefox</div>
+                    </div>
+
+                    <p style="color: #8b949e; line-height: 1.6; font-size: 0.95rem; margin: 0 0 20px 0;">
+                        A lightweight browser extension engineered by Apis Labs LLC that visually dims or hides paywalled websites directly on Google, Bing, and DuckDuckGo search results—featuring one-click domain blocking, curated category presets, and instant open-source article discovery.
+                    </p>
+
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <strong>One-Click Free Search</strong>
+                            <p>Re-queries blocked headlines while automatically excluding your blocklist to surface free-to-read coverage immediately.</p>
+                        </div>
+                        <div class="feature-item">
+                            <strong>Presets &amp; Custom Opacity</strong>
+                            <p>Toggle Finance, National News, and Tech domain packs or fine-tune custom dimming opacity and hide modes.</p>
+                        </div>
+                        <div class="feature-item">
+                            <strong>100% Local &amp; Private</strong>
+                            <p>Zero browsing history tracking or data collection—your custom blocklist stays strictly in synced browser storage.</p>
+                        </div>
+                    </div>
+
+                    <div class="button-group">
+                        <a href="https://gumroad.com" class="btn btn-primary" onclick="trackInterest(event, 'psd-pro', this.href)" target="_blank" rel="noopener">Get Lifetime License ($4.99)</a>
+                        <a href="https://github.com" class="btn btn-secondary" target="_blank" rel="noopener">View on GitHub</a>
+                    </div>
+                </section>
+
                 <section id="pane-out" class="portal-card">
                     <div class="product-header">
                         <div class="product-title-area">
